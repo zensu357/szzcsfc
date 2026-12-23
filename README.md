@@ -1,6 +1,6 @@
 # 免责声明 / Disclaimer 
 
-**本免责声明适用于《神州租车顺风车完整列表：纯协议技术分析与实现》文档及配套脚本。**  
+**本免责声明适用于szzc.md文档及配套脚本。**  
 **This disclaimer applies to the document “Complete List of CAR Inc. Hitch Rides: Pure-Protocol Technical Analysis and Implementation” and its accompanying scripts.**
 
 1. **仅用于学习与研究。** 本文档和脚本仅用于协议分析、技术研究、安全学习和经合法授权的测试，不构成对任何接口、密钥、身份字段、账号或数据访问权限的授权。  
